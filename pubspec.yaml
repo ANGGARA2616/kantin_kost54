@@ -1,0 +1,27 @@
+name: kantin_kost54  # ✅ TAMBAH BARIS INI
+description: Aplikasi Kantin Kost 54 dengan Flutter dan Supabase  # ✅ TAMBAH BARIS INI
+version: 1.0.0+1  # ✅ TAMBAH BARIS INI
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'  # ✅ TAMBAH BARIS INI
+
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.1.2
+  provider: ^6.1.1
+  cached_network_image: ^3.3.0
+  intl: ^0.18.1
+  image_picker: ^1.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true  # ✅ TAMBAH BARIS INI
+
+  # Optional: Add assets if you have images
+  # assets:
+  #   - assets/images/
